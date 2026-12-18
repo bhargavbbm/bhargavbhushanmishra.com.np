@@ -1,41 +1,79 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
   <title>Bhargav Bhushan Mishra</title>
-  <style>
-    * { box-sizing: border-box; }
-    html, body { margin: 0; min-height: 100%; }
-    body {
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-      background: #f7f7f5;
-      color: #171717;
-      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    }
-    main { text-align: center; }
-    h1 {
-      margin: 0 0 14px;
-      font-size: clamp(2rem, 5vw, 4rem);
-      font-weight: 500;
-      letter-spacing: -0.04em;
-    }
-    p {
-      margin: 0;
-      color: #666;
-      font-size: clamp(1rem, 2vw, 1.15rem);
-      font-weight: 400;
-    }
-  </style>
+  <meta name="description" content="Bhargav Bhushan Mishra, physics undergraduate at Ashoka University, interested in theoretical physics and astronomy.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <h1>Website under construction</h1>
-    <p>Bhargav Bhushan Mishra</p>
-  </main>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="page">
+    <nav class="sidebar" aria-label="Sections">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main id="main">
+      <header id="home" class="intro">
+        <h1>Bhargav Bhushan Mishra</h1>
+        <p class="role">Physics Undergraduate<br>Ashoka University</p>
+        <p class="interests">Interests: Theoretical Physics and Astronomy.</p>
+      </header>
+
+      <section id="about" aria-labelledby="about-title">
+        <h2 id="about-title">About</h2>
+        <p>I am an undergraduate studying physics at Ashoka University. I am interested in theoretical physics and astronomy.</p>
+      </section>
+
+      <section id="experience" aria-labelledby="experience-title">
+        <h2 id="experience-title">Experience</h2>
+        <!-- To add an experience, copy one <article> block and change its text. -->
+        <article class="entry">
+          <h3>Teaching Assistant</h3>
+          <p class="where">Lodha Genius Programme (LGP), Ashoka University</p>
+          <p>Worked as a teaching assistant for the programme.</p>
+        </article>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-title">
+        <h2 id="projects-title">Projects</h2>
+        <p class="muted">No projects listed yet.</p>
+        <!--
+          To add a project, delete the line above and add one block like this per project:
+
+          <article class="entry">
+            <h3>Project title</h3>
+            <p class="where">Where or with whom, and when</p>
+            <p>One or two sentences on what it is. <a href="https://example.com">Link</a></p>
+          </article>
+        -->
+      </section>
+
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <dl class="contact">
+          <dt>Email</dt>
+          <dd><a href="mailto:bhargavbhushan07@gmail.com">bhargavbhushan07@gmail.com</a></dd>
+          <dt>GitHub</dt>
+          <dd><a href="https://github.com/bhargavbbm">github.com/bhargavbbm</a></dd>
+        </dl>
+      </section>
+
+      <footer class="footer">
+        <p>&copy; 2026 Bhargav Bhushan Mishra</p>
+        <p>Side project: <a href="https://github.com/bhargavbbm/imposter">Imposter</a>, a party word game.</p>
+      </footer>
+    </main>
+  </div>
 </body>
 </html>
